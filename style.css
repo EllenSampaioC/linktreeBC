@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3e8e5;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Alinhar ao topo para parecer mais com a imagem */
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px; /* Adiciona um pouco de padding geral */
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #f3e8e5; /* Cor de fundo desejada */
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    padding: 30px 20px; /* Ajusta o padding interno */
+    text-align: center;
+    position: relative;
+    overflow: hidden; /* Garante que o conteúdo não vaze */
+}
+
+/* O bloco .container::before (gradiente) foi removido para exibir a cor de fundo sólida */
+
+.container > * {
+    position: relative; 
+    z-index: 1;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+.profile-pic-placeholder {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: #eee; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px auto;
+    overflow: hidden; 
+    /* Box-shadow atualizado com a cor #4a3c36 */
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.5), 0 0 0 5px #4a3c36;
+}
+
+.profile-pic-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.username {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #4a3c36;
+    margin-bottom: 8px;
+}
+
+.description {
+    font-size: 0.95em;
+    color: #4a3c36;
+    line-height: 1.4;
+    padding: 0 15px; 
+}
+
+/* O menu de opções de três pontos (options-menu) foi removido do HTML, mas o estilo é mantido para referência */
+.options-menu {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    color: #999;
+    font-size: 1.3em;
+}
+
+/* Novo bloco para os ícones sociais acima dos links */
+.social-links-above {
+    display: flex;
+    justify-content: center;
+    gap: 25px; /* Espaçamento entre os ícones sociais */
+    margin-top: 15px; /* Espaço para separar da descrição */
+    margin-bottom: 30px; /* Espaço para separar dos links principais */
+}
+
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    margin-bottom: 30px;
+}
+
+.link-button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f3e8e5; 
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #4a3c36;
+    font-size: 1em;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.link-button:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+.link-button span {
+    flex-grow: 1;
+    text-align: center; /* Centraliza o texto */
+}
+
+/* O ícone de três pontos dentro do botão (fa-ellipsis-h) foi removido do HTML, mas o estilo é mantido para referência */
+.link-button .fa-ellipsis-h {
+    color: #4a3c36;
+    font-size: 0.9em;
+}
+
+/* Estilos dos ícones sociais (aplicáveis agora a .social-links-above) */
+.social-icon {
+    font-size: 1.2em;
+    color: #4a3c36;
+    transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #333;
+}
