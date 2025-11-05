@@ -3,10 +3,10 @@ body {
     background-color: #f3e8e5;
     display: flex;
     justify-content: center;
-    align-items: flex-start; /* Alinhar ao topo para parecer mais com a imagem */
+    align-items: center; /* <--- CORREÇÃO: 'center' alinha verticalmente */
     min-height: 100vh;
     margin: 0;
-    padding: 20px; /* Adiciona um pouco de padding geral */
+    padding: 20px; 
     box-sizing: border-box;
 }
 
@@ -135,4 +135,5 @@ main {
 
 .social-icon:hover {
     color: #333;
+
 }
